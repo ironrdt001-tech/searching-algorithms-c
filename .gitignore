@@ -1,0 +1,13 @@
+# Generated build and inspection output
+.codex_build/
+presentation_repair_output/
+presentation_repaired_output/
+slide_renders/
+slide_renders_*/
+test_alt_dir/
+test_valid_dir/
+
+# Local Python artifacts and compiled binaries
+__pycache__/
+*.py[cod]
+*.exe
